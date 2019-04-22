@@ -26,3 +26,10 @@ By wrapping words inside brackets and separating them by a pipe you can list a c
 (|play|launch) application
 ```
 
+### Symbolic variants - Partially implemented
+With languages like Japanese that have multiple alphabets (hiragana, katakana, kanji), some characters/words are difficult to read and can be written in several different ways. The simplified versions can be produced by working with existing content and producing variants in most scenarios. Simply add § to the begging of a line or in the header.
+
+#### Example:
+```
+§お早う御座います
+```
