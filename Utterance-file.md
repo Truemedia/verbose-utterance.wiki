@@ -1,13 +1,5 @@
 ## Features
 
-### Word mangling - Not yet implemented
-Prepare for typos by allowing your utterances to be misspelled in several ways using strategies from (mispelr)[https://www.npmjs.com/package/node-mispelr] module. Simple declare ~ at the beginning of a line or one the first line (treated as a header).
-
-#### Examples (will product correct spelling and several misspellings):
-```
-~business
-``` 
-
 ### Lexicon coverage (Synset) - Implemented
 Using a lexicon file (*.lex.txt) generated with a (lexicon module)[https://www.npmjs.com/search?q=lemme-lex] which has words group by synonyms with a key called a synset, it is possible to target words using a synset in an expression rather than a word.
 
@@ -16,6 +8,14 @@ Expanding all the possible words with the same meaning eliminates the possibilit
 #### Example:
 ```
 <arrivalSalutation>
+```
+
+### Word mangling - Not yet implemented
+Prepare for typos by allowing your utterances to be misspelled in several ways using strategies from (mispelr)[https://www.npmjs.com/package/node-mispelr] module. Simple declare ~ at the beginning of a line or one the first line (treated as a header).
+
+#### Examples (will product correct spelling and several misspellings):
+```
+~business
 ```
 
 ### Utterance expansion - Implemented
