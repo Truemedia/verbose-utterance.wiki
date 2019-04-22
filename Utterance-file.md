@@ -10,7 +10,7 @@ Expanding all the possible words with the same meaning eliminates the possibilit
 <arrivalSalutation>
 ```
 
-### Slots/dynamic content
+### Slots/dynamic content - Not yet implemented
 Dynamic variables that provide data which is prone to constant change. Abstracts information that is inferred from slot files/scripts. Variables are referenced by typing a slot name between curly brackets {}.
 
 #### Examples:
