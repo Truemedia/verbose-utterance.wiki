@@ -10,6 +10,14 @@ Expanding all the possible words with the same meaning eliminates the possibilit
 <arrivalSalutation>
 ```
 
+### Symbolic variants - Partially implemented
+With languages like Japanese that have multiple alphabets (hiragana, katakana, kanji), some characters/words are difficult to read and can be written in several different ways. The simplified versions can be produced by working with existing content and producing variants in most scenarios. Simply add § to the begging of a line or in the header.
+
+#### Example:
+```
+§お早う御座います
+```
+
 ### Word mangling - Not yet implemented
 Prepare for typos by allowing your utterances to be misspelled in several ways using strategies from (mispelr)[https://www.npmjs.com/package/node-mispelr] module. Simple declare ~ at the beginning of a line or one the first line (treated as a header).
 
@@ -24,12 +32,4 @@ By wrapping words inside brackets and separating them by a pipe you can list a c
 #### Example:
 ```
 (|play|launch) application
-```
-
-### Symbolic variants - Partially implemented
-With languages like Japanese that have multiple alphabets (hiragana, katakana, kanji), some characters/words are difficult to read and can be written in several different ways. The simplified versions can be produced by working with existing content and producing variants in most scenarios. Simply add § to the begging of a line or in the header.
-
-#### Example:
-```
-§お早う御座います
 ```
