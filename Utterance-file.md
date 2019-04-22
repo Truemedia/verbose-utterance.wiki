@@ -1,7 +1,7 @@
 ## Features
 
 ### Lexicon coverage (Synset) - Implemented
-Using a lexicon file (*.lex.txt) generated with a (lexicon module)[https://www.npmjs.com/search?q=lemme-lex] which has words group by synonyms with a key called a synset, it is possible to target words using a synset in an expression rather than a word.
+Using a lexicon file (*.lex.txt) generated with a [lexicon module](https://www.npmjs.com/search?q=lemme-lex) which has words group by synonyms with a key called a synset, it is possible to target words using a synset in an expression rather than a word.
 
 Expanding all the possible words with the same meaning eliminates the possibility of a user using a phrase they would expect to be a valid utterance and being disappointed by it not being supported. Typed using synset surround by arrows <>
 
@@ -19,7 +19,7 @@ With languages like Japanese that have multiple alphabets (hiragana, katakana, k
 ```
 
 ### Word mangling - Not yet implemented
-Prepare for typos by allowing your utterances to be misspelled in several ways using strategies from (mispelr)[https://www.npmjs.com/package/node-mispelr] module. Simple declare ~ at the beginning of a line or one the first line (treated as a header).
+Prepare for typos by allowing your utterances to be misspelled in several ways using strategies from [mispelr](https://www.npmjs.com/package/node-mispelr) module. Simple declare ~ at the beginning of a line or one the first line (treated as a header).
 
 #### Examples (will product correct spelling and several misspellings):
 ```
@@ -27,7 +27,7 @@ Prepare for typos by allowing your utterances to be misspelled in several ways u
 ```
 
 ### Utterance expansion - Implemented
-By wrapping words inside brackets and separating them by a pipe you can list a choice of potential words that could be used as part of an utterance. Optionally make one of the options blank to allow the words to not be required. Uses the (Intent utterance expander lib)[https://www.npmjs.com/package/intent-utterance-expander]
+By wrapping words inside brackets and separating them by a pipe you can list a choice of potential words that could be used as part of an utterance. Optionally make one of the options blank to allow the words to not be required. Uses the [Intent utterance expander lib]|(https://www.npmjs.com/package/intent-utterance-expander)
 
 #### Example:
 ```
