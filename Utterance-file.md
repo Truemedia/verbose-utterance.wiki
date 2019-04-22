@@ -10,8 +10,8 @@ Expanding all the possible words with the same meaning eliminates the possibilit
 <arrivalSalutation>
 ```
 
-### Symbolic variants - Partially implemented
-With languages like Japanese that have multiple alphabets (hiragana, katakana, kanji), some characters/words are difficult to read and can be written in several different ways. The simplified versions can be produced by working with existing content and producing variants in most scenarios. Simply add § to the begging of a line or in the header.
+### Symbolic variants - Partially implemented (Japanese only)
+With languages like Japanese that have multiple alphabets (hiragana, katakana, kanji), some characters/words are difficult to read and can be written in several different ways. The simplified versions can be produced by working with existing content and producing variants in most scenarios when using the [kuroshiro module(https://www.npmjs.com/package/kuroshiro). Simply add § to the begging of a line or in the header.
 
 #### Example:
 ```
