@@ -10,6 +10,14 @@ Expanding all the possible words with the same meaning eliminates the possibilit
 <arrivalSalutation>
 ```
 
+### Slots/dynamic content
+Dynamic variables that provide data which is prone to constant change. Abstracts information that is inferred from slot files/scripts. Variables are referenced by typing a slot name between curly brackets {}.
+
+#### Examples:
+```
+buy {ProductName}
+```
+
 ### Symbolic variants - Partially implemented (Japanese only)
 With languages like Japanese that have multiple alphabets (hiragana, katakana, kanji), some characters/words are difficult to read and can be written in several different ways. The simplified versions can be produced by working with existing content and producing variants in most scenarios, utilising [kuroshiro](https://www.npmjs.com/package/kuroshiro). Simply add § to the begging of a line or in the header.
 
